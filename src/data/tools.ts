@@ -100,11 +100,11 @@ export const devices: Device[] = [
 
 export const agents = [
   {
-    name: "OpenAI Codex",
-    url: "https://openai.com/codex/",
-    logo: "/images/agents/codex.svg",
+    name: "T3 Code",
+    url: "https://t3.codes/",
+    logo: "/images/agents/t3code.svg",
     tag: "Primary agent",
-    detail: "GPT-6 Astra",
+    detail: "Claude Fable 5.2 + Opus 5.5",
     description: "My primary AI agent.",
   },
   {
