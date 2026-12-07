@@ -147,15 +147,14 @@ export const software: { category: string; items: SoftwareItem[] }[] = [
     items: [
       {
         links: [
-          { name: "Ghostty", url: "https://ghostty.org/" },
+          {
+            name: "Rex",
+            url: "https://www.superlogical.com/rex",
+          },
           { name: "zsh", url: "https://www.zsh.org/" },
           { name: "Starship", url: "https://starship.rs/" },
           { name: "tmux", url: "https://github.com/tmux/tmux" },
         ],
-        secondary: {
-          name: "Rex",
-          url: "https://www.superlogical.com/updates/public-testing-beginning",
-        },
       },
       {
         links: [{ name: "ChatGPT app", url: "https://chatgpt.com/download/" }],
