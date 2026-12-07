@@ -173,7 +173,7 @@ export const software: { category: string; items: SoftwareItem[] }[] = [
         note: "Primary browser",
       },
       {
-        links: [{ name: "Dia", url: "https://www.diabrowser.com/" }],
+        links: [{ name: "Ardia", url: "https://ardia.dev/" }],
         note: "Reading / research",
       },
       { links: [{ name: "Raycast", url: "https://www.raycast.com/" }] },
@@ -189,7 +189,7 @@ export const software: { category: string; items: SoftwareItem[] }[] = [
     items: [
       { links: [{ name: "Slack", url: "https://slack.com/" }] },
       { links: [{ name: "Linear", url: "https://linear.app/" }] },
-      { links: [{ name: "Granola", url: "https://www.granola.ai/" }] },
+      { links: [{ name: "Hex", url: "https://anoma.ly/hex/" }] },
       { links: [{ name: "Telegram", url: "https://telegram.org/" }] },
       {
         links: [
